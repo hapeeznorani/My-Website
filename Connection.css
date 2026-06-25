@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#580d0d,#8B0000,#632121);
+    min-height: 100vh;
+}
+
+.contact-section{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 40px 15px;
+}
+
+.contact-box{
+    width: 50%;
+    max-width: 600px;
+    margin: auto;
+    background: rgba(50, 50, 50, .08);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(50, 50, 50, .2);
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, .4);
+}
+
+.contact-box h2{
+    text-align: center;
+    color: white;
+    margin-bottom: 15px;
+    font-size: 35px;
+}
+
+.desc{
+    text-align: center;
+    color: #eee;
+    margin-bottom: 35px;
+    line-height: 1.8;
+}
+
+.contact-item{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+    padding: 15px 20px;
+    width: 100%;
+    max-width: 520px;
+    margin: 15px auto;
+    border-radius: 15px;
+    background: #f7f7f7;
+    transition: .3s;
+}
+
+.contact-item:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .25);
+}
+
+.icon{
+    width: 55px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    border-radius: 50%;
+    background: white;
+    color: white;
+    flex-shrink: 0;
+}
+
+.contact-item h3{
+    color: #8B0000;
+    margin-bottom: 6px;
+    font-size: 20px;
+}
+
+.contact-item p{
+    color: #333;
+    font-size: 17px;
+}
